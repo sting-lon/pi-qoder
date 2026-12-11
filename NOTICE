@@ -1,0 +1,18 @@
+pi-qoder
+=========
+
+This package bundles a WebAssembly module that is part of the Qoder CLI,
+published by Qoder (https://qoder.com).
+
+  assets/qoder-auth.wasm   qoder_auth_wasm, as embedded in qodercli 1.1.110
+  src/wasm-glue.js         the wasm-bindgen JavaScript glue for that module
+
+The module is included unchanged so that requests to Qoder's inference API can
+be signed and encoded the same way the official client does. It is used at
+runtime through its published exports only; no Qoder source is modified or
+redistributed beyond these two artifacts.
+
+Qoder and the Qoder CLI are the property of their respective owners. This
+package is not affiliated with, endorsed by, or supported by Qoder.
+
+The rest of this package is MIT licensed. See LICENSE.

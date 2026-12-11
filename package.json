@@ -1,0 +1,51 @@
+{
+  "name": "pi-qoder",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Qoder subscription provider for Pi",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/sting-lon/pi-qoder/main/assets/qoder-logo.png"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.9.1",
+    "@earendil-works/pi-coding-agent": "1.9.1",
+    "@types/node": "^22.19.19",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "qoder",
+    "provider",
+    "oauth"
+  ],
+  "files": [
+    "src/*.ts",
+    "src/*.js",
+    "assets/*.wasm",
+    "assets/*.png",
+    "README.md",
+    "CHANGELOG.md",
+    "NOTICE",
+    "LICENSE",
+    "tsconfig.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sting-lon/pi-qoder.git"
+  },
+  "homepage": "https://github.com/sting-lon/pi-qoder#readme",
+  "bugs": {
+    "url": "https://github.com/sting-lon/pi-qoder/issues"
+  }
+}
